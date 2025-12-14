@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "ac67a2a0-eae9-47e3-9a24-1befb8c5e56b",
+      "name": "Vidya P B",
+      "email": "vidyapb@123",
+      "passwordHash": "$2a$10$FsCIgzNB6uuK.f7rGelvPeVqr6QJ4jRNNHWCq7ketPwEriXeYTyVK",
+      "role": "user",
+      "createdAt": "2025-11-19T11:43:37.933Z"
+    },
+    {
+      "id": "e95f9552-02a6-451f-8fb1-31828b759602",
+      "name": "Vidya P B",
+      "email": "vidyapb098@gmail.com",
+      "passwordHash": "$2a$10$796sdXFSBrS8kCCBm3zqcO0N14lGPCK3V2bF6PKvmjH2eq4mPbmH6",
+      "role": "user",
+      "createdAt": "2025-11-20T10:37:50.006Z"
+    },
+    {
+      "id": "c5cfba91-be80-4da4-b50b-0e80682d43e4",
+      "name": "Vidya P B",
+      "email": "testuser@gmail.com",
+      "passwordHash": "$2a$10$EYaEvohnPJRoKLm7d7Pyl.ewc5YzzgBv1fdz65WXxLKC2V7tEbfOK",
+      "role": "user",
+      "createdAt": "2025-11-20T10:57:55.735Z"
+    },
+    {
+      "id": "a43a6cfd-72f5-416a-9114-3ac1fc3d3931",
+      "name": "Aneek",
+      "email": "ghoshaneek02@gmail.com",
+      "passwordHash": "$2a$10$DliKUQfkTbgdTOjuGmM1vuhNr/y4wa1rNN5y.9YfwaamIlgd9OcAq",
+      "role": "user",
+      "createdAt": "2025-11-24T15:56:41.279Z"
+    },
+    {
+      "id": "84a344b2-dfad-4c65-934c-7d4f47343622",
+      "name": "Aneek Ghosh",
+      "email": "ghoshaneek2002@gmail.com",
+      "passwordHash": "$2a$10$sAetqdvwZb8W/Alj4ulmsOijroydL/TI2VLD1lMk2Uxea/RSZPuH.",
+      "role": "user",
+      "createdAt": "2025-11-27T12:47:11.600Z"
+    },
+    {
+      "id": "a1a842e5-c0bc-4a3c-a845-1d749d95336a",
+      "name": "Vidya P B",
+      "email": "vidyapb@1234",
+      "passwordHash": "$2a$10$A8ngYwERDin79BaNUJIIH.HwhFq1n1eDp5zxtC7p/Yc1Kv1chjMNS",
+      "role": "user",
+      "createdAt": "2025-12-08T12:17:58.811Z"
+    }
+  ],
+  "sessions": [],
+  "courses": []
+}

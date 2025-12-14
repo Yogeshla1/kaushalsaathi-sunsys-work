@@ -1,0 +1,171 @@
+/* C:\Koushalsaathi(sunsys)1\app\globals.css */
+
+/* keep your imports and theme - unchanged */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* 🌸 KaushalSaathi Lavender Theme */
+  --background: #b78ed3; /* Soft lavender main background */
+  --foreground: #15151c; /* Deep charcoal text for contrast */
+
+  --card: #ffffff; /* White cards for clarity */
+  --card-foreground: #1f1f2e;
+
+  --popover: #ffffff;
+  --popover-foreground: #1f1f2e;
+
+  /* 🟣 Primary (lavender tone highlight) */
+  --primary: #a678d5;
+  --primary-foreground: #ffffff;
+
+  /* 🔵 Secondary (calm blue tone) */
+  --secondary: #6174cb;
+  --secondary-foreground: #ffffff;
+
+  /* 💜 Accent (soft pinkish lavender) */
+  --accent: #b48ed6;
+  --accent-foreground: #ffffff;
+
+  /* Muted (light lavender tint) */
+  --muted: #e8dbf2;
+  --muted-foreground: #5b5b7a;
+
+  /* 🔴 Destructive */
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  /* Borders & Input */
+  --border: #c9b5e0; /* Lavender border */
+  --input: #ffffff;
+  --ring: #a678d5;
+
+  /* 📊 Charts */
+  --chart-1: #a678d5; /* Lavender */
+  --chart-2: #6b7fd7; /* Blue */
+  --chart-3: #b48ed6; /* Pink lavender */
+  --chart-4: #d8b4fe; /* Light purple */
+  --chart-5: #9ca3af; /* Neutral gray */
+
+  --radius: 0.75rem;
+
+  /* Sidebar theme */
+  --sidebar: #ede3f7; /* Pale lavender */
+  --sidebar-foreground: #1f1f2e;
+  --sidebar-primary: #a678d5;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #6b7fd7;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #c9b5e0;
+  --sidebar-ring: #a678d5;
+}
+
+/* 🌙 Dark mode - deep lavender night */
+.dark {
+  --background: #2b1f38; 
+  --foreground: #f9fafb;
+
+  --card: #3a2a4b;
+  --card-foreground: #f9fafb;
+
+  --popover: #3a2a4b;
+  --popover-foreground: #f9fafb;
+
+  --primary: #c9a6f3;
+  --primary-foreground: #1f1f2e;
+
+  --secondary: #8899f2;
+  --secondary-foreground: #1f1f2e;
+
+  --accent: #b48ed6;
+  --accent-foreground: #1f1f2e;
+
+  --muted: #4b3a5e;
+  --muted-foreground: #d1d5db;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #f9fafb;
+
+  --border: #5a4a6b;
+  --input: #3a2a4b;
+  --ring: #c9a6f3;
+
+  --chart-1: #c9a6f3;
+  --chart-2: #8899f2;
+  --chart-3: #b48ed6;
+  --chart-4: #a678d5;
+  --chart-5: #6b7fd7;
+
+  --sidebar: #3a2a4b;
+  --sidebar-foreground: #f9fafb;
+  --sidebar-primary: #c9a6f3;
+  --sidebar-primary-foreground: #1f1f2e;
+  --sidebar-accent: #8899f2;
+  --sidebar-accent-foreground: #1f1f2e;
+  --sidebar-border: #5a4a6b;
+  --sidebar-ring: #b48ed6;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* 🌟 Animations (unchanged) */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+.animate-fade-in-up { animation: fadeInUp 0.6s ease-out; }
+.animate-pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
